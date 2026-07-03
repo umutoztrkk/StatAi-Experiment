@@ -1,0 +1,73 @@
+Ders,Konu,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024
+Türkçe,Sözcükte Anlam,2,2,1,1,1,1,0,1,1,1
+Türkçe,Cümlede Anlam,3,2,3,1,2,2,0,2,2,2
+Türkçe,Sözcük Türleri,1,2,2,1,2,2,0,2,2,2
+Türkçe,Sözcükte Yapı,1,3,1,2,1,1,0,1,1,1
+Türkçe,Cümlenin Ögeleri,1,0,1,0,1,1,0,1,1,1
+Türkçe,Cümle Türleri,1,0,0,1,0,0,0,0,0,0
+Türkçe,Dil Bilgisi Ses Olayları,1,1,1,1,1,1,0,1,1,1
+Türkçe,Yazım Kuralları,1,1,1,1,1,1,0,1,1,1
+Türkçe,Noktalama İşaretleri,1,1,0,1,1,1,0,1,1,1
+Türkçe,Anlatım Bozuklukları,0,0,0,0,1,1,0,1,1,1
+Türkçe,Paragrafta Anlam,13,14,14,15,14,14,0,16,15,15
+Türkçe,Paragrafta Anlatım Biçim,1,0,2,1,1,1,0,0,0,0
+Türkçe,Sözel Mantık,4,4,4,4,4,4,0,4,4,4
+Türkçe,TOPLAM SORU SAYISI,30,30,30,30,30,30,0,30,30,30
+Matematik,Temel Kavramlar,2,2,3,3,3,3,3,3,1,1
+Matematik,Rasyonel Sayılar - Ondalıklı Sayılar,2,2,2,2,2,2,2,2,2,5
+Matematik,Basit Eşitsizlikler,2,2,1,1,1,1,1,1,1,1
+Matematik,Mutlak Değer,2,2,1,0,1,1,1,1,1,1
+Matematik,Üslü Sayılar,2,2,2,2,2,3,3,2,2,0
+Matematik,Köklü Sayılar,2,2,2,2,2,2,2,1,2,1
+Matematik,Çarpanlara Ayırma,0,2,2,2,2,2,2,0,0,0
+Matematik,Oran - Orantı,2,2,0,0,1,1,1,1,1,1
+Matematik,Denklem Çözme,0,1,2,2,2,2,1,1,1,1
+Matematik,Problemler,2,2,2,2,2,2,2,8,8,8
+Matematik,Kümeler,0,2,0,2,2,2,2,0,1,1
+Matematik,Fonksiyonlar,2,1,1,3,3,2,2,1,1,1
+Matematik,İşlem,6,1,1,0,1,1,1,1,0,1
+Matematik,Permütasyon / Kombinasyon,0,0,0,0,0,0,0,0,0,1
+Matematik,Olasılık,7,0,1,2,2,2,2,1,1,1
+Matematik,Sayısal Mantık,5,3,6,3,0,0,0,4,4,4
+Matematik,TOPLAM SORU SAYISI,27,27,27,26,26,26,27,28,26,26
+Geometri,Geometrik Kavramlar ve Açılar,0,1,1,2,0,1,1,2,1,1
+Geometri,Çokgenler ve Dörtgenler,1,1,1,0,2,1,1,1,1,1
+Geometri,Çember ve Daire,1,1,0,1,1,1,1,1,1,1
+Geometri,Analitik Geometri,1,1,1,1,1,1,1,0,1,1
+Geometri,Katı Cisimler,0,0,0,0,0,0,0,0,0,0
+Geometri,TOPLAM SORU SAYISI,3,3,3,4,4,4,4,4,4,4
+Tarih,İslamiyet Öncesi Türk Tarihi - İlk ve Orta Çağda Türk Dünyası,1,1,1,0,0,0,0,1,1,1
+Tarih,İslamiyet Öncesi Türk Devletlerinde Kültür ve Uygarlık,1,0,1,1,1,1,1,1,1,1
+Tarih,İlk Türk İslam Devletleri - Türklerin İslamiyeti Kabulü,1,0,0,2,0,0,0,0,0,0
+Tarih,İlk Türk İslam Devletlerinde Kültür ve Uygarlık,0,2,2,1,2,2,2,1,1,1
+Tarih,Osmanlı Devleti Siyaseti,4,6,6,5,3,3,3,3,3,3
+Tarih,Osmanlı Devleti Kültür ve Uygarlık,5,3,3,2,5,5,5,5,5,5
+Tarih,20. Yüzyıl Osmanlı Devleti,3,3,3,3,4,4,4,4,4,4
+Tarih,Kurtuluş Savaşı,2,3,3,2,2,2,2,2,2,2
+Tarih,İnkılap Tarihi,4,3,2,3,5,5,5,5,5,5
+Tarih,Atatürk Dönemi İç ve Dış Politikalar,2,1,2,4,2,2,2,2,2,2
+Tarih,Atatürk’ün İlke ve İnkılapları,1,2,2,1,2,2,2,2,2,2
+Tarih,Çağdaş Türk ve Dünya Edebiyatı,3,3,2,3,2,2,2,2,2,2
+Tarih,TOPLAM SORU SAYISI,27,27,27,27,27,27,27,27,27,27
+Coğrafya,Türkiye’nin Coğrafi Konumu,2,1,1,1,1,1,1,1,1,1
+Coğrafya,Türkiye’nin İklimi ve Bitki Örtüsü,1,2,2,2,2,2,2,1,1,2
+Coğrafya,Türkiye’nin Fiziki Özellikleri,5,5,5,5,4,4,4,6,7,5
+Coğrafya,Türkiye’de Nüfus ve Yerleşme,3,3,2,1,2,2,2,2,2,2
+Coğrafya,Tarım,1,1,1,1,1,1,1,2,2,1
+Coğrafya,Hayvancılık,1,1,0,1,1,1,1,0,1,0
+Coğrafya,Madenler ve Enerji Kaynakları,2,1,1,2,2,3,3,3,1,2
+Coğrafya,Sanayi ve Endüstri,1,1,1,1,1,1,1,1,1,2
+Coğrafya,Ulaşım,1,1,1,1,1,0,0,1,2,1
+Coğrafya,Ticaret,1,1,1,1,1,1,1,1,1,1
+Coğrafya,Turizm,1,1,1,1,1,1,1,1,1,2
+Coğrafya,Bölgeler Coğrafyası,0,0,0,0,0,0,1,1,1,1
+Coğrafya,TOPLAM SORU SAYISI,18,18,18,18,18,18,18,18,18,18
+Vatandaşlık,Temel Hukuk Kavramları,2,1,1,2,3,3,3,2,2,2
+Vatandaşlık,Anayasal Kavramlar,1,0,0,1,0,0,0,1,4,4
+Vatandaşlık,Türk Anayasa Tarihi,0,1,0,1,0,0,0,1,0,0
+Vatandaşlık,Temel Hak Ödevler,1,1,0,0,0,0,0,0,1,0
+Vatandaşlık,Yasama,2,1,3,2,0,0,0,2,0,2
+Vatandaşlık,Yürütme,0,1,3,1,2,2,2,1,0,0
+Vatandaşlık,Yargı,1,1,1,0,2,2,2,0,0,1
+Vatandaşlık,İdare Hukuku,2,3,1,2,2,2,2,2,2,2
+Vatandaşlık,TOPLAM SORU SAYISI,9,9,9,9,9,9,9,9,9,9
